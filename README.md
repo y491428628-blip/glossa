@@ -23,6 +23,12 @@ Deploy Glossa from the Zenith catalogue. When it is running:
 2. Go to **Settings**, choose your AI provider, paste its API key and click **Test connection**.
 3. Go to **Overview** and click **Copy setup message for your team**. Paste it in your group chat.
 
+## Deploy on Weeny Cloud
+
+[Deploy Glossa on Weeny Cloud](https://weeny.cloud/deploy/glossa) and open the HTTPS URL when the install finishes.
+Sign in with the generated `ADMIN_PASSWORD`. The [deployment guide](https://weeny.cloud/recipes/glossa) shows
+how to retrieve it and configure route access for Immersive Translate.
+
 ## Connect Immersive Translate
 
 Each teammate does this once:
